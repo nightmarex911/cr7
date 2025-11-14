@@ -1,0 +1,71 @@
+{
+  "name": "cr7-website",
+  "version": "1.0.0",
+  "description": "Cristiano Ronaldo Tribute Website - Modern Next.js Application with detailed statistics, achievements, and interactive timeline",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nightmarex911/cr7.git"
+  },
+  "homepage": "https://github.com/nightmarex911/cr7#readme",
+  "bugs": {
+    "url": "https://github.com/nightmarex911/cr7/issues"
+  },
+  "scripts": {
+    "dev": "next dev -p 1112",
+    "build": "next build",
+    "start": "next start -p 1112",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.92.0",
+    "@react-three/fiber": "^8.15.0",
+    "clsx": "^2.1.0",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^11.0.0",
+    "gsap": "^3.12.2",
+    "lucide-react": "^0.344.0",
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "recharts": "^3.4.1",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/three": "^0.160.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.2.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "cr7",
+    "cristiano",
+    "ronaldo",
+    "football",
+    "soccer",
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "framer-motion",
+    "statistics",
+    "sports",
+    "tribute",
+    "website",
+    "responsive",
+    "modern"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
